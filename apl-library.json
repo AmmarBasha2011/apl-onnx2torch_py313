@@ -1,0 +1,20 @@
+{
+  "name": "onnx2torch_py313",
+  "package": "onnx2torch-py313",
+  "version": "1.0.0",
+  "title": "مكتبة onnx2torch_py313 — مكتبة onnx2torch للغة APL للغة APL",
+  "description": "مكتبة onnx2torch للغة APL. كلمات عربية للغة APL تلف حزمة onnx2torch.",
+  "entry": "onnx2torch_py313_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "onnx2torch-py313"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "onnx2torch_py313"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-onnx2torch_py313"
+}
